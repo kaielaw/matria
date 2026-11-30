@@ -8,7 +8,7 @@
 
 Aplikasi ini merupakan kalkulator matriks yang dibangun menggunakan HTML, CSS, dan JavaScript murni tanpa framework maupun library matematika eksternal. Seluruh logika komputasi ditulis dari nol, mulai dari operasi baris elementer hingga algoritma eliminasi Gauss-Jordan, sehingga mencerminkan pemahaman konseptual yang sesungguhnya.
 
-Aplikasi dapat dijalankan langsung di browser tanpa instalasi apapun, cukup dengan membuka file `index.html`.
+Aplikasi dapat dijalankan langsung di browser tanpa instalasi apapun, cukup dengan membuka file `index.html` atau melalui link https://matria-xi.vercel.app
 
 ---
 
@@ -74,17 +74,12 @@ Aplikasi hanya menerima **bilangan bulat** sebagai elemen matriks (contoh: `2`, 
 ---
 
 ## Cara Menjalankan
-
+### Local
 1. Unduh atau clone repositori ini
 2. Buka file `index.html` di browser
 3. Pilih operasi (Determinan, Invers, atau SPL) dari sidebar
 4. Masukkan ukuran matriks dan elemen-elemennya
 5. Tekan **Calculate** untuk melihat hasil dan langkah-langkah penyelesaian
-
 Tidak diperlukan koneksi internet, server, maupun instalasi apapun.
-
----
-
-## Repositori
-
-[github.com/kaielaw/KalkulatorMatriks](https://github.com/kaielaw/KalkulatorMatriks)
+### Website
+https://matria-xi.vercel.app
